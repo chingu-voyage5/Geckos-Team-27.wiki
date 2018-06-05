@@ -1,17 +1,17 @@
 # Quick Links!
 
-1.  [Branch Naming Convention](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/2.-Git-%26-Workflow#branch-naming-convention)
-2.  [Common Commands](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/2.-Git-%26-Workflow#common-commands)
-    1.  [Creating/switching to/deleting branches](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/2.-Git-%26-Workflow#creatingswitching-todeleting-branches)
-    2.  [Staging/committing/pushing](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/2.-Git-%26-Workflow#stagingcommittingpushing)
-    3.  [Merging/fixing conflicts](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/2.-Git-%26-Workflow#mergingfixing-conflicts)
-    4.  [Cloning, working with remotes](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/2.-Git-%26-Workflow#cloning-working-with-remotes)
-3.  [The Workflow](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/2.-Git-%26-Workflow#the-workflow)
-    1.  [Start working on a new feature branch](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/2.-Git-%26-Workflow#start-working-on-a-new-feature-branch)
-    2.  [Merge a local branch to the local dev branch.](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/2.-Git-%26-Workflow#merge-a-local-branch-to-the-local-dev-branch)
-    3.  [Prepare to open a pull request on Github](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/2.-Git-%26-Workflow#prepare-to-open-a-pull-request-on-github)
-    4.  [Clean up after successfully completing a pull request](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/2.-Git-%26-Workflow#clean-up-after-successfully-completing-a-pull-request)
-4.  [Reference](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/2.-Git-%26-Workflow#reference)
+1.  [Branch Naming Convention](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/Git-Workflow#branch-naming-convention)
+2.  [Common Commands](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/Git-Workflow#common-commands)
+    1.  [Creating/switching to/deleting branches](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/Git-Workflow#creatingswitching-todeleting-branches)
+    2.  [Staging/committing/pushing](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/Git-Workflow#stagingcommittingpushing)
+    3.  [Merging/fixing conflicts](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/Git-Workflow#mergingfixing-conflicts)
+    4.  [Cloning, working with remotes](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/Git-Workflow#cloning-working-with-remotes)
+3.  [The Workflow](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/Git-Workflow#the-workflow)
+    1.  [Start working on a new feature branch](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/Git-Workflow#start-working-on-a-new-feature-branch)
+    2.  [Merge a local branch to the local dev branch.](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/Git-Workflow#merge-a-local-branch-to-the-local-dev-branch)
+    3.  [Prepare to open a pull request on Github](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/Git-Workflow#prepare-to-open-a-pull-request-on-github)
+    4.  [Clean up after successfully completing a pull request](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/Git-Workflow#clean-up-after-successfully-completing-a-pull-request)
+4.  [Reference](https://github.com/chingu-voyage5/Geckos-Team-27/wiki/Git-Workflow#reference)
 
 # Branch Naming Convention
 
